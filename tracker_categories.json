@@ -1,0 +1,26 @@
+{
+    "essentials.csv": [
+        "Food",
+        "Water",
+        "Rent",
+        "Utilities"
+    ],
+    "bush_project.csv": [
+        "Worker Payment",
+        "Food",
+        "Materials",
+        "Personal",
+        "Transport"
+    ],
+    "building_project.csv": [
+        "Transport",
+        "Personal",
+        "Food And Water",
+        "Worker Payment",
+        "Materials"
+    ],
+    "trackers\\access_money.csv": [
+        "Project",
+        "Personal"
+    ]
+}

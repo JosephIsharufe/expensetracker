@@ -1,0 +1,25 @@
+{ "Essentials": [
+        "Food", "Water", "Rent", "Utilities"
+    ],
+    "Transportation": [
+        "Fuel", "Bus Fare", "Repairs", "Parking"
+    ],
+    "Health": [
+        "Medications", "Hospital", "Insurance"
+    ],
+    "Education & Self-Development": [
+        "Books", "Courses", "Seminars"
+    ],
+    "Personal": [
+        "Clothes", "Haircut", "Gym"
+    ],
+    "Work/Projects": [
+        "Tools", "Worker Payment", "Materials", "Equipment"
+    ],
+    "Leisure & Lifestyle": [
+        "Entertainment", "Subscriptions", "Travel"
+    ],
+    "Income": [
+        "Salary", "Freelance", "Investments", "Side Hustles"
+    ]
+}
